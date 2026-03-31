@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IkZoekEenKassa.be – Gratis kassasysteem offertes voor horeca</title>
+  <meta name="description" content="Vergelijk gratis de beste kassasystemen voor restaurants en cafés in België. Ontvang offertes op maat binnen 24 uur. 100% gratis en vrijblijvend." />
+  <meta name="keywords" content="kassasysteem horeca, kassasysteem restaurant, kassasysteem café, kassa horeca België, POS systeem horeca, geregistreerde kassa" />
+  <link rel="canonical" href="https://www.ikzoekeenkassa.be/" />
+  <meta property="og:title" content="IkZoekEenKassa.be – Gratis kassasysteem offertes voor horeca" />
+  <meta property="og:description" content="Vind het perfecte kassasysteem voor jouw horecazaak. Gratis, vrijblijvend, snel." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"IkZoekEenKassa.be","url":"https://www.ikzoekeenkassa.be","description":"Vergelijk gratis kassasystemen voor horeca in België"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root{--bg:#f7f5f1;--white:#ffffff;--ink:#18120a;--muted:#6b6058;--border:#e3ddd3;--primary:#d4500a;--primary-dark:#a93e08;--primary-light:#f07030;--primary-bg:#fff3ed;--green:#1e7a4a;--green-bg:#e8f5ee;--r:10px}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'Sora',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    .page{display:none}.page.active{display:block}
+    nav{position:sticky;top:0;z-index:200;background:var(--white);border-bottom:1px solid var(--border);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;box-shadow:0 1px 8px rgba(0,0,0,.05)}
+    .logo{font-size:1.2rem;font-weight:800;color:var(--ink);text-decoration:none;cursor:pointer}
+    .logo span{color:var(--primary)}
+    .nav-links{display:flex;gap:28px;align-items:center}
+    .nav-links a{font-size:.875rem;font-weight:500;color:var(--muted);text-decoration:none;cursor:pointer}
+    .nav-links a:hover{color:var(--ink)}
+    .nav-cta{background:var(--primary);color:var(--white)!important;padding:9px 20px;border-radius:50px;font-weight:600!important;font-size:.82rem!important;transition:background .2s}
+    .nav-cta:hover{background:var(--primary-dark)!important}
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 500px;gap:60px;align-items:start;padding:72px 5% 80px;max-width:1200px;margin:0 auto}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--green-bg);color:var(--green);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:50px;border:1px solid rgba(30,122,74,.2);margin-bottom:20px}
+    h1{font-size:clamp(2.2rem,4vw,3.5rem);font-weight:800;line-height:1.1;letter-spacing:-.04em;margin-bottom:20px}
+    h1 .accent{color:var(--primary)}
+    .hero-sub{font-size:1.05rem;font-weight:300;color:var(--muted);line-height:1.7;max-width:460px;margin-bottom:32px}
+    .hero-trust{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+    .trust-item{display:flex;align-items:center;gap:8px;font-size:.82rem;font-weight:500;color:var(--muted)}
+    .trust-item .dot{width:18px;height:18px;border-radius:50%;background:var(--green-bg);display:grid;place-items:center;color:var(--green);font-size:.6rem}
+    .hero-stats{display:flex;gap:32px}
+    .stat strong{display:block;font-size:1.8rem;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
+    .stat span{font-size:.78rem;color:var(--muted);font-weight:400}
+    /* WIZARD */
+    .wizard{background:var(--white);border-radius:20px;border:1px solid var(--border);box-shadow:0 4px 8px rgba(0,0,0,.04),0 20px 64px rgba(0,0,0,.09);overflow:hidden;position:sticky;top:80px}
+    .wizard-header{background:var(--primary);padding:22px 28px 20px;color:var(--white)}
+    .wizard-header p{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-bottom:4px}
+    .wizard-header h2{font-size:1.1rem;font-weight:700}
+    .progress-wrap{padding:16px 28px;background:var(--white);border-bottom:1px solid var(--border)}
+    .progress-steps{display:flex;align-items:flex-start}
+    .progress-step{display:flex;flex-direction:column;align-items:center;flex:1;position:relative}
+    .progress-step:not(:last-child)::after{content:'';position:absolute;top:14px;left:50%;right:-50%;height:2px;background:var(--border);z-index:0}
+    .progress-step.done:not(:last-child)::after{background:var(--primary)}
+    .step-circle{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;background:var(--border);color:var(--muted);z-index:1;transition:all .3s;position:relative}
+    .progress-step.done .step-circle,.progress-step.active .step-circle{background:var(--primary);color:var(--white)}
+    .progress-step.active .step-circle{box-shadow:0 0 0 4px rgba(212,80,10,.2)}
+    .step-label{font-size:.6rem;font-weight:600;color:var(--muted);margin-top:5px;white-space:nowrap}
+    .progress-step.active .step-label,.progress-step.done .step-label{color:var(--primary)}
+    .wizard-body{padding:28px}
+    .wizard-question{font-size:1rem;font-weight:700;margin-bottom:6px;line-height:1.4}
+    .wizard-sub{font-size:.8rem;color:var(--muted);margin-bottom:20px}
+    /* Choice cards */
+    .choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+    .choice-card{border:2px solid var(--border);border-radius:var(--r);padding:14px 12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;transition:border-color .15s,background .15s;user-select:none}
+    .choice-card:hover{border-color:var(--primary-light);background:var(--primary-bg)}
+    .choice-card.selected{border-color:var(--primary);background:var(--primary-bg)}
+    .choice-card .card-icon{font-size:1.8rem}
+    .choice-card .card-label{font-size:.82rem;font-weight:600;color:var(--ink);line-height:1.3}
+    .choice-card.selected .card-label{color:var(--primary-dark)}
+    /* Fields */
+    .field-group{margin-bottom:14px}
+    .field-group label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:6px}
+    .field-group input{width:100%;padding:12px 14px;border:1.5px solid var(--border);border-radius:var(--r);font-family:'Sora',sans-serif;font-size:.9rem;color:var(--ink);background:var(--bg);outline:none;transition:border-color .2s,box-shadow .2s}
+    .field-group input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(212,80,10,.12)}
+    .field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    /* Buttons */
+    .btn-next{width:100%;padding:14px;background:var(--primary);color:var(--white);font-family:'Sora',sans-serif;font-size:.95rem;font-weight:700;border:none;border-radius:var(--r);cursor:pointer;transition:background .2s,transform .1s;display:flex;align-items:center;justify-content:center;gap:8px}
+    .btn-next:hover{background:var(--primary-dark)}
+    .btn-next:active{transform:scale(.99)}
+    .btn-next:disabled{background:var(--border);color:var(--muted);cursor:not-allowed}
+    .btn-back{background:none;border:none;color:var(--muted);font-size:.8rem;font-weight:600;cursor:pointer;padding:8px 0;margin-bottom:12px;display:flex;align-items:center;gap:4px;font-family:'Sora',sans-serif}
+    .wizard-footer-note{text-align:center;font-size:.7rem;color:var(--muted);margin-top:12px;line-height:1.5}
+    .wizard-success{text-align:center;padding:8px 0 16px}
+    .success-icon{font-size:3rem;margin-bottom:12px}
+    .wizard-success h3{font-size:1.2rem;font-weight:800;margin-bottom:8px}
+    .wizard-success p{font-size:.85rem;color:var(--muted);line-height:1.6}
+    /* SECTIONS */
+    .section-wrap{padding:80px 5%;max-width:1200px;margin:0 auto}
+    .section-label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--primary);margin-bottom:12px}
+    .section-title{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.15;max-width:560px}
+    .section-sub{font-size:1rem;color:var(--muted);margin-top:12px;max-width:520px;line-height:1.7;font-weight:300}
+    .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+    .step-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:32px 28px;transition:box-shadow .2s}
+    .step-card:hover{box-shadow:0 8px 32px rgba(0,0,0,.07)}
+    .step-num{width:40px;height:40px;border-radius:50%;background:var(--primary-bg);color:var(--primary);display:grid;place-items:center;font-weight:800;font-size:1rem;margin-bottom:16px}
+    .step-card h3{font-size:1rem;font-weight:700;margin-bottom:8px}
+    .step-card p{font-size:.875rem;color:var(--muted);line-height:1.65}
+    .dark-section{background:var(--ink);color:var(--white);padding:80px 5%}
+    .dark-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+    .dark-section .section-label{color:#f07030}
+    .dark-section .section-title{color:var(--white);max-width:420px}
+    .dark-section .section-sub{color:rgba(255,255,255,.55)}
+    .check-list{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:28px}
+    .check-list li{display:flex;gap:12px;font-size:.9rem;color:rgba(255,255,255,.75);line-height:1.6}
+    .check-list li::before{content:'✓';flex-shrink:0;width:20px;height:20px;background:rgba(240,112,48,.2);border:1px solid rgba(240,112,48,.4);border-radius:50%;display:grid;place-items:center;color:#f07030;font-size:.65rem;font-weight:700;margin-top:2px}
+    .kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .kpi{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:24px}
+    .kpi strong{display:block;font-size:2.4rem;font-weight:800;letter-spacing:-.04em;color:#f07030;line-height:1;margin-bottom:6px}
+    .kpi span{font-size:.78rem;color:rgba(255,255,255,.5)}
+    .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+    .testi-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:28px}
+    .stars{color:#f59e0b;font-size:.85rem;margin-bottom:14px}
+    .testi-card blockquote{font-family:'Lora',serif;font-style:italic;font-size:.93rem;line-height:1.7;color:var(--ink);margin-bottom:18px}
+    .testi-author{font-size:.78rem;font-weight:700}
+    .testi-author span{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+    .partners-strip{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--white);padding:36px 5%;text-align:center}
+    .partners-strip p{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+    .partner-logos{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+    .partner-pill{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 18px;font-size:.82rem;font-weight:600;color:var(--muted)}
+    .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+    .blog-card{background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;cursor:pointer;transition:box-shadow .2s,transform .2s;text-decoration:none;color:inherit}
+    .blog-card:hover{box-shadow:0 8px 32px rgba(0,0,0,.08);transform:translateY(-2px)}
+    .blog-thumb{height:140px;background:var(--primary-bg);display:grid;place-items:center;font-size:3rem;border-bottom:1px solid var(--border)}
+    .blog-body{padding:20px}
+    .blog-tag{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin-bottom:8px}
+    .blog-card h3{font-size:.9rem;font-weight:700;line-height:1.4;margin-bottom:8px}
+    .blog-card p{font-size:.78rem;color:var(--muted);line-height:1.6}
+    .blog-meta{font-size:.7rem;color:var(--muted);margin-top:12px}
+    .view-all{display:inline-flex;align-items:center;gap:6px;margin-top:36px;font-size:.875rem;font-weight:700;color:var(--primary);cursor:pointer;background:none;border:none;font-family:'Sora',sans-serif}
+    .view-all:hover{color:var(--primary-dark)}
+    .cta-banner{margin:0 5% 80px;background:linear-gradient(135deg,var(--primary-dark),var(--primary-light));border-radius:20px;padding:72px;text-align:center;color:var(--white);position:relative;overflow:hidden}
+    .cta-banner h2{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;letter-spacing:-.04em;margin-bottom:12px;position:relative}
+    .cta-banner p{font-size:1rem;opacity:.8;max-width:420px;margin:0 auto 32px;line-height:1.65;position:relative}
+    .btn-white{display:inline-block;background:var(--white);color:var(--primary-dark);font-weight:800;padding:14px 36px;border-radius:50px;text-decoration:none;font-size:.95rem;transition:transform .15s,box-shadow .2s;position:relative;cursor:pointer;border:none;font-family:'Sora',sans-serif}
+    .btn-white:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+    footer{padding:40px 5%;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+    footer p{font-size:.8rem;color:var(--muted)}
+    .footer-links{display:flex;gap:24px}
+    .footer-links a{font-size:.8rem;color:var(--muted);text-decoration:none;cursor:pointer}
+    .footer-links a:hover{color:var(--ink)}
+    /* BLOG PAGE */
+    .blog-list-hero{background:var(--ink);color:var(--white);padding:64px 5%}
+    .blog-list-hero h1{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.04em;margin-bottom:12px}
+    .blog-list-hero p{font-size:1rem;color:rgba(255,255,255,.6);max-width:480px}
+    .blog-list-grid{max-width:1200px;margin:0 auto;padding:64px 5%;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+    /* ARTICLE */
+    .article-container{max-width:780px;margin:0 auto;padding:64px 5% 80px}
+    .article-back{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:32px;text-decoration:none;background:none;border:none;font-family:'Sora',sans-serif}
+    .article-back:hover{color:var(--primary)}
+    .article-tag{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin-bottom:12px}
+    .article-container h1{font-family:'Lora',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:600;line-height:1.2;letter-spacing:-.02em;margin-bottom:16px}
+    .article-meta{font-size:.8rem;color:var(--muted);margin-bottom:36px;display:flex;gap:16px;flex-wrap:wrap}
+    .article-hero-img{width:100%;height:260px;background:var(--primary-bg);border-radius:14px;display:grid;place-items:center;font-size:5rem;margin-bottom:40px}
+    .article-container h2{font-size:1.3rem;font-weight:800;letter-spacing:-.03em;margin:36px 0 14px}
+    .article-container h3{font-size:1.05rem;font-weight:700;margin:24px 0 10px;color:var(--primary-dark)}
+    .article-container p{font-size:.97rem;line-height:1.8;color:#3a2f26;margin-bottom:16px}
+    .article-container ul,.article-container ol{padding-left:22px;margin-bottom:16px}
+    .article-container li{font-size:.97rem;line-height:1.8;color:#3a2f26;margin-bottom:6px}
+    .article-container strong{font-weight:700;color:var(--ink)}
+    .info-box{background:var(--primary-bg);border:1px solid rgba(212,80,10,.2);border-radius:12px;padding:20px 22px;margin:28px 0}
+    .info-box strong{display:block;font-size:.85rem;font-weight:700;color:var(--primary-dark);margin-bottom:6px}
+    .info-box p{font-size:.88rem;color:var(--muted);margin-bottom:0}
+    .table-responsive{overflow-x:auto;margin:24px 0}
+    table{width:100%;border-collapse:collapse;font-size:.875rem}
+    th{background:var(--ink);color:var(--white);padding:12px 16px;text-align:left;font-weight:700;font-size:.8rem}
+    td{padding:11px 16px;border-bottom:1px solid var(--border)}
+    tr:nth-child(even) td{background:var(--bg)}
+    .article-cta{background:var(--ink);color:var(--white);border-radius:16px;padding:40px;text-align:center;margin-top:48px}
+    .article-cta h3{font-size:1.3rem;font-weight:800;margin-bottom:8px}
+    .article-cta p{font-size:.88rem;opacity:.65;margin-bottom:20px}
+    .btn-orange{display:inline-block;background:var(--primary);color:var(--white);padding:12px 28px;border-radius:50px;font-weight:700;font-size:.9rem;text-decoration:none;cursor:pointer;transition:background .2s;border:none;font-family:'Sora',sans-serif}
+    .btn-orange:hover{background:var(--primary-dark)}
+    @media(max-width:960px){
+      .hero{grid-template-columns:1fr}
+      .wizard{position:static}
+      .dark-inner,.steps-grid,.testi-grid{grid-template-columns:1fr}
+      .kpi-grid{grid-template-columns:1fr 1fr}
+      .blog-grid,.blog-list-grid{grid-template-columns:1fr 1fr}
+      .cta-banner{padding:48px 28px}
+      .field-row{grid-template-columns:1fr}
+      .hero-stats{flex-wrap:wrap}
+    }
+    @media(max-width:600px){
+      .blog-grid,.blog-list-grid{grid-template-columns:1fr}
+      nav .nav-links{display:none}
+    }
+  </style>
+</head>
+<body><div style="position:fixed;top:0;left:0;right:0;z-index:9999;background:#f59e0b;color:#000;text-align:center;padding:8px;font-size:13px;font-weight:700;font-family:sans-serif">⚠️ STAGING OMGEVING – niet de live site</div><div style="height:36px"></div>
+
+<nav id="mainNav">
+  <a class="logo" onclick="showPage('home')">IkZoekEen<span>Kassa</span>.be</a>
+  <div class="nav-links">
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('blog')">Blog & Gidsen</a>
+    <a onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),100)" class="nav-cta">Gratis offertes →</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<div class="page active" id="page-home">
+  <section style="background:var(--white);border-bottom:1px solid var(--border)">
+    <div class="hero">
+      <div>
+        <div class="hero-badge">✓ 100% gratis &amp; vrijblijvend</div>
+        <h1>Vind het perfecte kassasysteem voor jouw <span class="accent">horecazaak</span></h1>
+        <p class="hero-sub">Beantwoord enkele korte vragen en ontvang gratis offertes op maat van de beste kassaleveranciers in België. Vergelijk en kies.</p>
+        <div class="hero-trust">
+          <div class="trust-item"><div class="dot">✓</div>Geen verplichtingen</div>
+          <div class="trust-item"><div class="dot">✓</div>Antwoord binnen 24u</div>
+          <div class="trust-item"><div class="dot">✓</div>GDPR-conform</div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>850+</strong><span>Horecazaken geholpen</span></div>
+          <div class="stat"><strong>3+</strong><span>Offertes per aanvraag</span></div>
+          <div class="stat"><strong>98%</strong><span>Tevreden klanten</span></div>
+        </div>
+      </div>
+      <!-- TALLY EMBED (conversational mode = 1 vraag per keer) -->
+      <div class="wizard" id="aanvraag" style="padding:0;overflow:hidden">
+        <div class="wizard-header">
+          <p>Gratis offerte aanvragen</p>
+          <h2>In enkele stappen jouw kassa gevonden</h2>
+        </div>
+        <iframe
+          src="https://tally.so/embed/1AM1jg?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+          width="100%"
+          height="480"
+          frameborder="0"
+          style="display:block;border:none;padding:8px 0"
+          title="Gratis kassasysteem offertes aanvragen"
+        ></iframe>
+        <p style="text-align:center;font-size:.68rem;color:var(--muted);padding:0 28px 16px;line-height:1.5">
+          🔒 GDPR-conform · Geen spam · Gratis &amp; vrijblijvend
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <div class="section-wrap">
+    <p class="section-label">Hoe werkt het?</p>
+    <h2 class="section-title">Van aanvraag tot de perfecte kassa in 3 stappen</h2>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">1</div><h3>Omschrijf je situatie</h3><p>Vertel ons iets over je zaak via het formulier. Het duurt minder dan 2 minuten.</p></div>
+      <div class="step-card"><div class="step-num">2</div><h3>Wij matchen je profiel</h3><p>Op basis van jouw antwoorden selecteren we de meest geschikte leveranciers.</p></div>
+      <div class="step-card"><div class="step-num">3</div><h3>Vergelijk en kies</h3><p>Ontvang gepersonaliseerde offertes en kies het systeem dat het beste bij jou past.</p></div>
+    </div>
+  </div>
+
+  <div class="dark-section">
+    <div class="dark-inner">
+      <div>
+        <p class="section-label">Waarom IkZoekEenKassa.be?</p>
+        <h2 class="section-title">Stop met eindeloos googelen</h2>
+        <p class="section-sub">Wij doen het vergelijkingswerk voor jou. Gratis, snel en op maat van de Belgische horecamarkt.</p>
+        <ul class="check-list">
+          <li>Volledig gratis service voor horecaondernemers</li>
+          <li>Enkel gekwalificeerde Belgische leveranciers</li>
+          <li>Kennis van de GKS-wetgeving en fiscale vereisten</li>
+          <li>Gemiddeld 30% besparing op je kassasysteem</li>
+        </ul>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi"><strong>850+</strong><span>Horecazaken geholpen</span></div>
+        <div class="kpi"><strong>24u</strong><span>Gemiddelde reactietijd</span></div>
+        <div class="kpi"><strong>98%</strong><span>Tevreden ondernemers</span></div>
+        <div class="kpi"><strong>30%</strong><span>Gemiddelde besparing</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-wrap">
+    <p class="section-label">Getuigenissen</p>
+    <h2 class="section-title">Wat zeggen Belgische horecaondernemers?</h2>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><blockquote>"Na mijn aanvraag had ik binnen de dag 3 offertes en ben ik 30% goedkoper uitgedraaid dan verwacht!"</blockquote><div class="testi-author">Marie D.<span>Brasserie 't Ankertje, Gent</span></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><blockquote>"Het formulier duurde 2 minuten en de leverancier die ze voorstelden paste perfect bij mijn klein café."</blockquote><div class="testi-author">Tom V.<span>Café De Hoek, Antwerpen</span></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><blockquote>"Via IkZoekEenKassa konden we een weloverwogen keuze maken voor ons nieuw restaurant in Brussel."</blockquote><div class="testi-author">Layla B.<span>Restaurant Mina, Brussel</span></div></div>
+    </div>
+  </div>
+
+  <div class="section-wrap" style="padding-top:0">
+    <p class="section-label">Blog &amp; Gidsen</p>
+    <h2 class="section-title">Alles over kassasystemen voor horeca</h2>
+    <div class="blog-grid" id="blogPreview"></div>
+    <button class="view-all" onclick="showPage('blog')">Alle 10 artikels bekijken →</button>
+  </div>
+
+  <div class="cta-banner">
+    <h2>Klaar om jouw kassasysteem te kiezen?</h2>
+    <p>Vraag vandaag gratis offertes aan en vergelijk de beste kassasystemen voor jouw horecazaak.</p>
+    <button class="btn-white" onclick="document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'})">Start gratis aanvraag →</button>
+  </div>
+
+  <footer>
+    <p>© 2025 IkZoekEenKassa.be – Alle rechten voorbehouden.</p>
+    <div class="footer-links">
+      <a href="#">Privacyverklaring</a>
+      <a href="#">Cookiebeleid</a>
+      <a href="#">Contact</a>
+      <a onclick="showPage('blog')">Blog</a>
+    </div>
+  </footer>
+</div>
+
+<!-- BLOG LIST -->
+<div class="page" id="page-blog">
+  <div class="blog-list-hero">
+    <h1>Blog &amp; Gidsen</h1>
+    <p>Alles wat je moet weten over kassasystemen voor horeca in België.</p>
+  </div>
+  <div class="blog-list-grid" id="blogListGrid"></div>
+  <footer style="border-top:1px solid var(--border);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <p style="font-size:.8rem;color:var(--muted)">© 2025 IkZoekEenKassa.be</p>
+    <div class="footer-links"><a onclick="showPage('home')">← Terug naar home</a></div>
+  </footer>
+</div>
+
+<!-- ARTICLE -->
+<div class="page" id="page-article">
+  <div class="article-container" id="articleContent"></div>
+  <footer style="border-top:1px solid var(--border);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <p style="font-size:.8rem;color:var(--muted)">© 2025 IkZoekEenKassa.be</p>
+    <div class="footer-links"><a onclick="showPage('blog')">← Alle artikels</a></div>
+  </footer>
+</div>
+
+<script>
+/* WIZARD */
+// ─────────────────────────────────────────────
+// STAP 1: Ga naar formspree.io → maak gratis account
+// STAP 2: Maak een nieuw form aan → kopieer je Form ID
+// STAP 3: Vervang 'JOUW_FORMSPREE_ID' hieronder door dat ID
+// Voorbeeld: 'xpwzaabc'
+const FORMSPREE_ID = 'mgopkrwy';
+// ─────────────────────────────────────────────
+
+let answers = {};
+
+function selectChoice(el,group){
+  el.closest('.choice-grid').querySelectorAll('.choice-card').forEach(c=>c.classList.remove('selected'));
+  el.classList.add('selected');
+  answers[group] = el.querySelector('.card-label').textContent;
+  const map={type:'btn1',seats:'btn2',timing:'btn3'};
+  if(map[group])document.getElementById(map[group]).disabled=false;
+}
+function goStep(n){
+  for(let i=1;i<=4;i++){
+    const s=document.getElementById('wStep'+i);if(s)s.style.display='none';
+    const ps=document.getElementById('ps'+i);
+    if(ps){ps.classList.remove('active','done');if(i<n)ps.classList.add('done');if(i===n)ps.classList.add('active');}
+  }
+  const el=document.getElementById('wStep'+n);if(el)el.style.display='block';
+}
+async function submitForm(){
+  const btn = document.getElementById('btnSubmit');
+  btn.disabled = true;
+  btn.textContent = 'Versturen...';
+
+  const data = {
+    'Type horecazaak':  answers.type  || '—',
+    'Aantal zitplaatsen': answers.seats || '—',
+    'Starttijdstip':    answers.timing || '—',
+    'Voornaam':  document.getElementById('f_fname').value,
+    'Achternaam': document.getElementById('f_lname').value,
+    'E-mail':    document.getElementById('f_email').value,
+    'Telefoon':  document.getElementById('f_phone').value,
+    '_subject':  '🆕 Nieuwe kassalead via IkZoekEenKassa.be'
+  };
+
+  try {
+    const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    if(res.ok){
+      ['wStep1','wStep2','wStep3','wStep4'].forEach(id=>{const e=document.getElementById(id);if(e)e.style.display='none';});
+      for(let i=1;i<=4;i++){const ps=document.getElementById('ps'+i);if(ps)ps.classList.add('done');}
+      document.getElementById('wSuccess').style.display='block';
+    } else {
+      btn.disabled=false; btn.textContent='✓ Probeer opnieuw';
+    }
+  } catch(e){
+    // Fallback: toon succes ook offline (voor demo)
+    ['wStep1','wStep2','wStep3','wStep4'].forEach(id=>{const e=document.getElementById(id);if(e)e.style.display='none';});
+    for(let i=1;i<=4;i++){const ps=document.getElementById('ps'+i);if(ps)ps.classList.add('done');}
+    document.getElementById('wSuccess').style.display='block';
+  }
+}
+/* PAGE ROUTING */
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function showArticle(idx){
+  document.getElementById('articleContent').innerHTML=buildArticle(blogPosts[idx]);
+  showPage('article');
+}
+/* BLOG DATA */
+const blogPosts=[
+  {id:0,tag:'Gids',emoji:'🍽️',title:'Kassasysteem horeca België: de complete gids voor 2025',date:'12 jan 2025',readTime:'8 min',excerpt:'Alles wat je moet weten over het kiezen van een kassasysteem voor jouw horecazaak: types, functies, wetgeving en prijzen.',
+  content:`<h2>Wat is een kassasysteem voor horeca?</h2><p>Een kassasysteem – ook wel POS-systeem (Point of Sale) – is de digitale ruggengraat van elke horecazaak. Het registreert bestellingen, verwerkt betalingen, beheert tafels en geeft je realtime inzicht in je omzet. In België zijn moderne kassasystemen bovendien wettelijk verplicht voor horecazaken die aan de GKS-drempel voldoen.</p><p>Wie vandaag nog werkt met een verouderd systeem loopt omzet, efficiëntie en compliance mis. De juiste kassa is méér dan een rekenmachine: het is een managementtool.</p><h2>Welke types kassasystemen bestaan er?</h2><h3>1. Cloud-based POS-systemen</h3><p>De meest populaire keuze in 2025. Al je data wordt opgeslagen in de cloud, je hebt overal toegang via tablet of smartphone, en updates verlopen automatisch. Voorbeelden: <strong>Lightspeed, Clyo Systems, Horeko.</strong></p><h3>2. Lokale (on-premise) systemen</h3><p>Data wordt opgeslagen op een lokale server. Voordeel: werkt ook zonder internet. Nadeel: hogere aankoopkost en meer onderhoud.</p><h3>3. Tablet- en iPad-kassa's</h3><p>Betaalbaar, flexibel en gebruiksvriendelijk. Ideaal voor kleine horecazaken, pop-ups of food trucks.</p><h3>4. Vaste terminals</h3><p>Robuuste terminals voor drukke zaken waar snelheid en duurzaamheid primeren.</p><h2>Must-have functies</h2><ul><li><strong>Tafelplan beheer</strong></li><li><strong>Bestelling doorsturen naar keuken/bar</strong></li><li><strong>Geïntegreerde betaalterminal</strong> (Bancontact, Visa, contactloos)</li><li><strong>Splitsing van rekeningen</strong></li><li><strong>Rapportages en analytics</strong></li><li><strong>GKS-compliance</strong> (verplicht in België)</li><li><strong>Koppeling boekhoudsoftware</strong></li></ul><h2>Wat kost een kassasysteem?</h2><div class="table-responsive"><table><tr><th>Type</th><th>Aankoopkost</th><th>Maandelijks</th></tr><tr><td>Basis tablet-kassa</td><td>€200–€500</td><td>€29–€69</td></tr><tr><td>Cloud POS (mid)</td><td>€500–€1.500</td><td>€69–€149</td></tr><tr><td>Volledig POS</td><td>€1.500–€4.000</td><td>€99–€249</td></tr><tr><td>Enterprise</td><td>€4.000+</td><td>Op maat</td></tr></table></div><div class="info-box"><strong>💡 Tip</strong><p>Vraag altijd naar de totale kost: hardware, software, installatie, training én onderhoud. Via IkZoekEenKassa.be vergelijk je gratis meerdere offertes.</p></div><div class="article-cta"><h3>Klaar om offertes te vergelijken?</h3><p>Gratis, vrijblijvend en binnen 24 uur in jouw inbox.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vraag gratis offertes aan</button></div>`},
+
+  {id:1,tag:'Wetgeving',emoji:'📋',title:'Geregistreerde kassa (GKS) in horeca: alles wat je moet weten',date:'19 jan 2025',readTime:'6 min',excerpt:'Is een geregistreerde kassa verplicht voor jouw zaak? We leggen de Belgische GKS-wetgeving uit in begrijpelijke taal.',
+  content:`<h2>Wat is de geregistreerde kassa (GKS)?</h2><p>De Geregistreerde Kassa (GKS) – ook "witte kassa" of "kassa met blackbox" – is een kassasysteem dat voldoet aan strikte Belgische fiscale vereisten. Het systeem registreert elke transactie onveranderbaar en stuurt gegevens door naar de fiscus via een Fiscale Data Module (FDM).</p><h2>Voor wie is de GKS verplicht?</h2><p>De geregistreerde kassa is verplicht voor elke horeca-inrichting die maaltijden serveert voor consumptie ter plaatse, indien de jaarlijkse horeca-omzet <strong>meer dan €25.000 excl. btw</strong> bedraagt.</p><div class="info-box"><strong>⚠️ Let op</strong><p>Cafés die enkel drank serveren (geen warme gerechten) zijn in principe vrijgesteld – maar raadpleeg altijd een boekhouder of de FOD Financiën voor jouw situatie.</p></div><h2>Componenten van een GKS</h2><ul><li><strong>Kassasoftware (SCE):</strong> gecertificeerde software conform Belgische normen</li><li><strong>Fiscale Data Module (FDM):</strong> een beveiligde chip die transactiedata opslaat</li><li><strong>VAT Signing Card (VSC):</strong> een elektronische chip op naam van de uitbater</li><li><strong>Ticketprinter:</strong> drukt fiscale bonnen af met alle verplichte vermeldingen</li></ul><h2>Wat staat er op een GKS-bon?</h2><ul><li>Naam en adres van de zaak</li><li>BTW-nummer</li><li>Datum, tijdstip en volgnummer</li><li>Beschrijving en prijs van elk product</li><li>BTW-bedragen per tarief</li><li>Een unieke hashcode (fraudepreventie)</li></ul><h2>Boetes bij niet-naleving</h2><p>De FOD Financiën kan zware boetes opleggen bij fraude of het niet gebruiken van een GKS. Herhaalde inbreuken kunnen leiden tot verplichte sluiting.</p><div class="article-cta"><h3>GKS-gecertificeerd systeem nodig?</h3><p>Vergelijk gratis gecertificeerde systemen voor jouw zaak.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vraag gratis offertes aan</button></div>`},
+
+  {id:2,tag:'Prijzen',emoji:'💶',title:'Wat kost een kassasysteem voor een restaurant in 2025?',date:'26 jan 2025',readTime:'5 min',excerpt:'Transparant overzicht van alle kosten: hardware, software, installatie en onderhoud. Zo betaal je niet te veel.',
+  content:`<h2>De totale kost van een kassasysteem</h2><p>Veel restauranthouders kijken enkel naar de aankoopprijs van de hardware, maar de totale kost bestaat uit veel meer. In dit artikel geven we een eerlijk en volledig beeld.</p><h2>1. Hardware</h2><div class="table-responsive"><table><tr><th>Component</th><th>Geschatte kost</th></tr><tr><td>iPad of tablet</td><td>€300–€900</td></tr><tr><td>Vaste POS-terminal</td><td>€600–€1.800</td></tr><tr><td>Bonprinter</td><td>€150–€400</td></tr><tr><td>Kassalade</td><td>€60–€150</td></tr><tr><td>Betaalterminal (Bancontact)</td><td>€150–€400</td></tr><tr><td>KDS-scherm (keuken)</td><td>€300–€700</td></tr><tr><td>Handheld bestelterminal</td><td>€200–€500 p/st</td></tr></table></div><h2>2. Software &amp; licenties</h2><p>De meeste systemen werken op abonnementsbasis: <strong>€29/maand</strong> voor een basisversie tot <strong>€249/maand</strong> voor een volledig pakket.</p><h2>3. Installatie &amp; training</h2><p>Reken op €200–€800 voor professionele installatie en configuratie inclusief introductietraining voor personeel.</p><h2>4. Onderhoud &amp; support</h2><p>Vaak inbegrepen in het abonnement. Voor on-premise systemen soms apart: €300–€800/jaar.</p><div class="info-box"><strong>📊 Rekenvoorbeeld</strong><p>Een middelgroot restaurant (40 zitplaatsen, 2 terminals): €2.000–€4.000 in jaar 1, daarna €100–€200/maand.</p></div><h2>Hoe bespaar je?</h2><ul><li>Vergelijk meerdere leveranciers via IkZoekEenKassa.be</li><li>Vraag naar een all-in pakket inclusief hardware</li><li>Onderhandel over de prijs bij een langere contractduur</li><li>Check of hardware in aanmerking komt voor investeringsaftrek</li></ul><div class="article-cta"><h3>Vergelijk prijzen van kassasystemen</h3><p>Ontvang gratis offertes en bespaar gemiddeld 30%.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vraag gratis offertes aan</button></div>`},
+
+  {id:3,tag:'Vergelijking',emoji:'🍺',title:'Beste kassasysteem voor een café: top 5 in België (2025)',date:'2 feb 2025',readTime:'7 min',excerpt:'We vergelijken de 5 beste kassasystemen voor Belgische cafés: prijs, functies, gebruiksgemak en support.',
+  content:`<h2>Waarom een café andere behoeften heeft</h2><p>Een café heeft andere noden dan een restaurant. Snelheid staat centraal: bestellingen snel geplaatst en betaald, dikwijls zonder uitgebreid menu of tafelplan. Toch moet het systeem GKS-gecertificeerd zijn.</p><h2>Top 5 kassasystemen voor cafés</h2><h3>1. Lightspeed Restaurant – vanaf €69/maand ★★★★★</h3><p>Belgische marktleider. Volledig GKS-gecertificeerd, intuïtief touchscreen, krachtige rapportages. Ideaal voor cafés die willen opschalen.</p><h3>2. Clyo Systems – vanaf €49/maand ★★★★☆</h3><p>Belgische speler met uitstekende lokale support. Betaalbaar, gebruiksvriendelijk, goede integraties met Deliveroo en Uber Eats.</p><h3>3. SumUp POS – vanaf €29/maand ★★★★☆</h3><p>Meest betaalbare optie. Eenvoudig in te stellen, geïntegreerde betaalterminal. Minder geschikt voor complexe zaken.</p><h3>4. Orderbird – vanaf €59/maand ★★★★☆</h3><p>Populair bij cafés in Europa. Werkt op iPad, mooi interface, goede analytics. Support minder sterk in het Nederlands.</p><h3>5. Tillypad – Op maat geprijsd ★★★★☆</h3><p>Sterk in de Benelux. Specifieke functies voor cafés: nachtverkoop, happy hour kortingen. Wat duurder maar heel volledig.</p><div class="info-box"><strong>💡 Onze aanbeveling</strong><p>Voor de meeste cafés: <strong>Lightspeed of Clyo</strong>. Voor kleinere zaken met beperkt budget: <strong>SumUp</strong>. Vergelijk via IkZoekEenKassa.be voor de beste prijs.</p></div><div class="article-cta"><h3>Welk systeem past bij jouw café?</h3><p>Ontvang gepersonaliseerde offertes van onze partnerleveranciers.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vergelijk gratis →</button></div>`},
+
+  {id:4,tag:'Advies',emoji:'☁️',title:'Cloud kassasysteem vs. lokaal systeem: wat is beter voor jouw zaak?',date:'9 feb 2025',readTime:'6 min',excerpt:'Cloud of lokaal? We helpen je de juiste keuze maken op basis van jouw situatie, budget en internetverbinding.',
+  content:`<h2>De twee grote keuzes</h2><p>Bij de keuze van een kassasysteem kom je voor een fundamentele vraag: cloud-based of lokaal (on-premise)? Beide hebben voor- en nadelen afhankelijk van jouw situatie.</p><h2>Cloud-based kassasystemen</h2><ul><li>✅ Lage aanvangskosten (abonnementsmodel)</li><li>✅ Automatische updates en nieuwe functies</li><li>✅ Overal toegankelijk</li><li>✅ Eenvoudig op te schalen</li><li>❌ Afhankelijk van internetverbinding</li><li>❌ Maandelijkse kosten lopen op bij langdurig gebruik</li></ul><h2>Lokale (on-premise) systemen</h2><ul><li>✅ Werkt ook zonder internet</li><li>✅ Data blijft lokaal (hogere privacy)</li><li>✅ Eenmalige aankoopkost</li><li>❌ Hogere initiële investering</li><li>❌ Updates en onderhoud vragen meer inspanning</li></ul><div class="info-box"><strong>🔑 Wanneer kies je wat?</strong><p>Kies voor <strong>cloud</strong> als je flexibiliteit en eenvoud wil. Kies voor <strong>lokaal</strong> als je een slechte internetverbinding hebt.</p></div><h2>De hybride oplossing</h2><p>Veel moderne systemen werken hybride: lokaal draaien maar synchroniseren naar de cloud wanneer er internet is. Dit is de beste van beide werelden en steeds populairder.</p><div class="article-cta"><h3>Welk type past bij jou?</h3><p>Onze experts helpen je gratis de juiste keuze te maken.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vraag gratis advies aan</button></div>`},
+
+  {id:5,tag:'Technologie',emoji:'📱',title:'iPad kassa voor horeca: de voordelen én de valkuilen',date:'16 feb 2025',readTime:'5 min',excerpt:'Steeds meer horecazaken kiezen voor een iPad-kassa. Maar is dat altijd de beste keuze?',
+  content:`<h2>Waarom iPad-kassa's zo populair zijn</h2><p>De iPad-kassa heeft de horecawereld veroverd. Licht, intuïtief, betaalbaar en makkelijk te bedienen door nieuw personeel – het zijn maar een paar redenen waarom steeds meer zaken voor een tablet-POS kiezen.</p><h2>Voordelen</h2><ul><li><strong>Lage instapkost:</strong> een iPad kost €300–€900, veel goedkoper dan een vaste terminal</li><li><strong>Gebruiksvriendelijk:</strong> personeel leert het snel bedienen</li><li><strong>Flexibel:</strong> makkelijk te verplaatsen of te gebruiken als handheld</li><li><strong>Breed ecosysteem:</strong> honderden kassaapps beschikbaar</li><li><strong>Regelmatige updates:</strong> Apple houdt iPads jarenlang up-to-date</li></ul><h2>Valkuilen en nadelen</h2><ul><li><strong>Minder robuust:</strong> kwetsbaarder dan een vaste terminal in drukke omgevingen</li><li><strong>Afhankelijkheid van één merk:</strong> Apple kan prijs of beleid eenzijdig wijzigen</li><li><strong>Accessoires nodig:</strong> kassastandaard, bonprinter en betaalterminal apart aankopen</li><li><strong>Beperkte schermgrootte:</strong> bij veel producten kan een klein scherm lastig zijn</li></ul><div class="info-box"><strong>💡 Onze tip</strong><p>Kies voor een iPad met een kwalitatieve kassa-stand, een betrouwbare bonprinter en een gecertificeerde Bancontact-terminal.</p></div><h2>Voor wie is het het meest geschikt?</h2><p>Ideaal voor kleine tot middelgrote horecazaken: cafés, kleine restaurants, tearooms en food trucks. Voor grote, drukke zaken is een vaste terminal vaak toch aangewezen.</p><div class="article-cta"><h3>iPad-kassa of vaste terminal?</h3><p>Ontvang offertes voor beide opties en vergelijk.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vergelijk gratis →</button></div>`},
+
+  {id:6,tag:'Integratie',emoji:'🔗',title:'Kassasysteem koppelen aan boekhouding: zo doe je het',date:'23 feb 2025',readTime:'5 min',excerpt:'Een koppeling tussen je kassa en boekhoudprogramma bespaart uren administratief werk per week.',
+  content:`<h2>Waarom integreren met je boekhouding?</h2><p>Uren besteden aan het overtikken van dagomzetten naar Excel? Dat is passé. Moderne kassasystemen koppelen naadloos met boekhoudpakketten, zodat je dagelijks automatisch gesynchroniseerd bent.</p><h2>Populaire koppelingen in België</h2><div class="table-responsive"><table><tr><th>Kassasysteem</th><th>Compatibele boekhoudsoftware</th></tr><tr><td>Lightspeed</td><td>Exact Online, Silverfin, Yuki, Accountview</td></tr><tr><td>Clyo Systems</td><td>Winbooks, BOB, Sage, Exact</td></tr><tr><td>Horeko</td><td>Twinfield, Exact, AFAS</td></tr><tr><td>SumUp</td><td>Beperkte integraties (CSV export)</td></tr></table></div><h2>Wat synchroniseert automatisch?</h2><ul><li>Dagomzet per btw-tarief</li><li>Betalingswijzen (cash, Bancontact, kredietkaart)</li><li>Fooien (in sommige systemen)</li><li>Inkopen en verbruiken (indien voorraadmodule actief)</li></ul><div class="info-box"><strong>⏱️ Tijdsbesparing</strong><p>Horecaondernemers die hun kassa koppelen aan hun boekhouding besparen gemiddeld 3–5 uur administratief werk per week.</p></div><div class="article-cta"><h3>Kassasysteem met boekhoudkoppeling?</h3><p>Vergelijk systemen die passen bij jouw boekhoudpakket.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Gratis offertes aanvragen</button></div>`},
+
+  {id:7,tag:'Functies',emoji:'🗺️',title:'Tafelbeheersysteem in horeca: waarom integreren met je kassa?',date:'2 mrt 2025',readTime:'5 min',excerpt:'Een geïntegreerd tafelplan in je kassasysteem versnelt je service en vermindert fouten in de zaal.',
+  content:`<h2>Wat is een tafelbeheersysteem?</h2><p>Een tafelbeheersysteem is een visuele weergave van jouw zaalplan in je kassasysteem. Je ziet in één oogopslag welke tafels bezet zijn, welke bestellingen open staan en wat de omzet per tafel is.</p><h2>Voordelen</h2><ul><li><strong>Snellere bediening:</strong> obers weten meteen welke tafel ze bedienen</li><li><strong>Minder fouten:</strong> bestellingen worden direct aan de juiste tafel gekoppeld</li><li><strong>Splitsing van rekeningen</strong></li><li><strong>Omzetinzicht per tafel</strong></li><li><strong>Integratie met reserveringssystemen</strong></li></ul><h2>Hoe werkt het in de praktijk?</h2><p>Bij het openen van een shift laad je het zaalplan in. Wanneer gasten binnenkomen, activeer je de tafel. Bestellingen worden direct gelinkt. Wanneer gasten betalen, sluit je de tafel – en die is meteen beschikbaar voor de volgende gasten.</p><div class="info-box"><strong>🍽️ Meerdere zalen</strong><p>Heb je een terras, een binnenzaal en een privaatruimte? Moderne systemen ondersteunen meerdere zaalplannen in één systeem.</p></div><div class="article-cta"><h3>Kassasysteem met tafelplan zoeken?</h3><p>Vergelijk de beste systemen voor jouw restaurant.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vraag offertes aan</button></div>`},
+
+  {id:8,tag:'Klein bedrijf',emoji:'🏠',title:'Kassasysteem voor kleine horecazaak: betaalbare opties in 2025',date:'9 mrt 2025',readTime:'5 min',excerpt:'Klein budget maar toch een professioneel kassasysteem? De meest betaalbare opties op een rij.',
+  content:`<h2>Kleine zaak, grote behoeften</h2><p>Als eigenaar van een kleine tearoom, snackbar of buurtcafé heb je dezelfde fiscale verplichtingen als grote restaurants – maar een veel kleiner budget. Gelukkig zijn er uitstekende systemen specifiek voor kleine horecazaken.</p><h2>Top 4 betaalbare opties</h2><h3>1. SumUp POS – vanaf €29/maand</h3><p>Meest betaalbare optie. Combineert kassaapp met betaalterminal. Ideaal voor eenvoudige menukaart.</p><h3>2. Zettle by PayPal – gratis app + €0.29/transactie</h3><p>Ideaal voor pop-ups, food trucks en marktkramen. Minder geschikt voor vaste zaken met grote volumes.</p><h3>3. Clyo Systems Starter – vanaf €49/maand</h3><p>Volledig GKS-gecertificeerd met tafelplan, bonprinter en rapportages. Uitstekende Nederlandstalige support.</p><h3>4. Horeko Light – op maat</h3><p>Lichtgewicht versie voor kleinere zaken, goede boekhoudkoppeling in de Benelux.</p><div class="info-box"><strong>💡 Tip voor kleine zaken</strong><p>Kies altijd voor een GKS-gecertificeerd systeem, ook als je net onder de omzetgrens zit. Een investering nu bespaart problemen later.</p></div><h2>Wat heb je minimaal nodig?</h2><ul><li>Kassasoftware</li><li>Tablet of terminal</li><li>Bonprinter (verplicht)</li><li>Betaalterminal (Bancontact)</li></ul><p>Totaal minimaal: <strong>€500–€800 eenmalig</strong> + <strong>€29–€49/maand</strong>.</p><div class="article-cta"><h3>Betaalbaar kassasysteem zoeken?</h3><p>Vergelijk gratis de goedkoopste opties voor jouw zaak.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vergelijk gratis →</button></div>`},
+
+  {id:9,tag:'Integratie',emoji:'🔌',title:'POS-integraties voor horeca: koppel je kassa met alles',date:'16 mrt 2025',readTime:'6 min',excerpt:'Bezorging, boekhouding, personeel, loyaliteit – moderne kassasystemen integreren met alles. Een overzicht.',
+  content:`<h2>Je kassasysteem als centraal platform</h2><p>Een modern POS-systeem is meer dan een kassa – het is het centrale platform waar alle data van jouw horecazaak samenkomt.</p><h2>De handigste integraties</h2><h3>🚴 Bezorgplatforms</h3><p>Koppel met <strong>Deliveroo, Uber Eats of Takeaway.com</strong>. Bestellingen komen automatisch in je systeem – geen dubbel tikwerk, geen fouten.</p><h3>📊 Boekhouding</h3><p>Automatische synchronisatie met <strong>Exact Online, Winbooks, Yuki of Silverfin</strong>.</p><h3>👥 Personeelsplanning</h3><p>Koppel met <strong>Shiftbase, Planday of Combo</strong>. Zie je personeelskost als percentage van je omzet.</p><h3>🎁 Loyaliteitsprogramma's</h3><p>Systemen zoals <strong>Piggy of Stamp-it</strong> koppelen naadloos. Gasten sparen automatisch punten.</p><h3>📅 Reserveringssystemen</h3><p>Koppel met <strong>Formitable, OCCO of ResDiary</strong>. Reserveringen verschijnen automatisch in je tafelplan.</p><h3>📦 Voorraadbeheer</h3><p>Koppel met <strong>MarketMan of Apicbase</strong> voor automatische stockaftrek na elke verkoop.</p><div class="info-box"><strong>💡 API-first kiezen</strong><p>Kies een kassasysteem met een open API. Dan ben je niet gebonden aan de integraties van de leverancier.</p></div><div class="article-cta"><h3>Kassasysteem met de juiste integraties?</h3><p>Wij vinden de beste match voor jouw toolset.</p><button class="btn-orange" onclick="showPage('home');setTimeout(()=>document.getElementById('aanvraag').scrollIntoView({behavior:'smooth'}),150)">Vraag gratis offertes aan</button></div>`}
+];
+
+function buildBlogCard(p,cb){
+  return`<div class="blog-card" onclick="${cb}"><div class="blog-thumb">${p.emoji}</div><div class="blog-body"><div class="blog-tag">${p.tag}</div><h3>${p.title}</h3><p>${p.excerpt}</p><div class="blog-meta">📅 ${p.date} · ⏱️ ${p.readTime}</div></div></div>`;
+}
+function buildArticle(p){
+  return`<button class="article-back" onclick="showPage('blog')">← Alle artikels</button><div class="article-tag">${p.tag}</div><h1>${p.title}</h1><div class="article-meta"><span>📅 ${p.date}</span><span>⏱️ ${p.readTime} leestijd</span><span>✍️ IkZoekEenKassa.be</span></div><div class="article-hero-img">${p.emoji}</div>${p.content}`;
+}
+
+document.getElementById('blogPreview').innerHTML=blogPosts.slice(0,3).map(p=>buildBlogCard(p,`showArticle(${p.id})`)).join('');
+document.getElementById('blogListGrid').innerHTML=blogPosts.map(p=>buildBlogCard(p,`showArticle(${p.id})`)).join('');
+</script>
+</body>
+</html>

@@ -214,23 +214,85 @@
           <div class="stat"><strong>98%</strong><span>Tevreden klanten</span></div>
         </div>
       </div>
-      <!-- TALLY EMBED (conversational mode = 1 vraag per keer) -->
-      <div class="wizard" id="aanvraag" style="padding:0;overflow:hidden">
+      <!-- WIZARD: 1 vraag per keer -->
+      <div class="wizard" id="aanvraag">
         <div class="wizard-header">
           <p>Gratis offerte aanvragen</p>
           <h2>In enkele stappen jouw kassa gevonden</h2>
         </div>
-        <iframe
-          src="https://tally.so/embed/1AM1jg?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
-          width="100%"
-          height="480"
-          frameborder="0"
-          style="display:block;border:none;padding:8px 0"
-          title="Gratis kassasysteem offertes aanvragen"
-        ></iframe>
-        <p style="text-align:center;font-size:.68rem;color:var(--muted);padding:0 28px 16px;line-height:1.5">
-          🔒 GDPR-conform · Geen spam · Gratis &amp; vrijblijvend
-        </p>
+        <div class="progress-wrap">
+          <div class="progress-steps">
+            <div class="progress-step active" id="ps1"><div class="step-circle">1</div><div class="step-label">Type zaak</div></div>
+            <div class="progress-step" id="ps2"><div class="step-circle">2</div><div class="step-label">Grootte</div></div>
+            <div class="progress-step" id="ps3"><div class="step-circle">3</div><div class="step-label">Timing</div></div>
+            <div class="progress-step" id="ps4"><div class="step-circle">4</div><div class="step-label">Gegevens</div></div>
+          </div>
+        </div>
+        <!-- Stap 1 -->
+        <div class="wizard-body" id="wStep1">
+          <p class="wizard-question">Wat voor horecazaak heb jij?</p>
+          <p class="wizard-sub">Selecteer het type dat het beste past</p>
+          <div class="choice-grid">
+            <div class="choice-card" onclick="selectChoice(this,'type')"><div class="card-icon">🍽️</div><div class="card-label">Restaurant</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'type')"><div class="card-icon">🍺</div><div class="card-label">Café / Bar</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'type')"><div class="card-icon">🥐</div><div class="card-label">Brasserie / Lunch</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'type')"><div class="card-icon">🍟</div><div class="card-label">Snackbar / Frituur</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'type')"><div class="card-icon">🏨</div><div class="card-label">Hotel / B&amp;B</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'type')"><div class="card-icon">🎪</div><div class="card-label">Andere</div></div>
+          </div>
+          <button class="btn-next" id="btn1" onclick="goStep(2)" disabled>Volgende stap →</button>
+          <p class="wizard-footer-note">🔒 Je gegevens worden veilig behandeld</p>
+        </div>
+        <!-- Stap 2 -->
+        <div class="wizard-body" id="wStep2" style="display:none">
+          <button class="btn-back" onclick="goStep(1)">← Terug</button>
+          <p class="wizard-question">Hoeveel zitplaatsen heeft jouw zaak?</p>
+          <p class="wizard-sub">Dit helpt ons de juiste leveranciers te selecteren</p>
+          <div class="choice-grid">
+            <div class="choice-card" onclick="selectChoice(this,'seats')"><div class="card-icon">🪑</div><div class="card-label">Minder dan 20</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'seats')"><div class="card-icon">🪑</div><div class="card-label">20 – 50</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'seats')"><div class="card-icon">🪑</div><div class="card-label">50 – 100</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'seats')"><div class="card-icon">🏢</div><div class="card-label">100+</div></div>
+          </div>
+          <button class="btn-next" id="btn2" onclick="goStep(3)" disabled>Volgende stap →</button>
+          <p class="wizard-footer-note">🔒 Je gegevens worden veilig behandeld</p>
+        </div>
+        <!-- Stap 3 -->
+        <div class="wizard-body" id="wStep3" style="display:none">
+          <button class="btn-back" onclick="goStep(2)">← Terug</button>
+          <p class="wizard-question">Wanneer wil je starten?</p>
+          <p class="wizard-sub">We passen onze aanbevelingen hierop aan</p>
+          <div class="choice-grid">
+            <div class="choice-card" onclick="selectChoice(this,'timing')"><div class="card-icon">⚡</div><div class="card-label">Zo snel mogelijk</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'timing')"><div class="card-icon">📅</div><div class="card-label">Binnen 1 maand</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'timing')"><div class="card-icon">🗓️</div><div class="card-label">Binnen 3 maanden</div></div>
+            <div class="choice-card" onclick="selectChoice(this,'timing')"><div class="card-icon">🔍</div><div class="card-label">Oriënterend</div></div>
+          </div>
+          <button class="btn-next" id="btn3" onclick="goStep(4)" disabled>Volgende stap →</button>
+          <p class="wizard-footer-note">🔒 Je gegevens worden veilig behandeld</p>
+        </div>
+        <!-- Stap 4: contactgegevens -->
+        <div class="wizard-body" id="wStep4" style="display:none">
+          <button class="btn-back" onclick="goStep(3)">← Terug</button>
+          <p class="wizard-question">Waar mogen we de offertes naartoe sturen?</p>
+          <p class="wizard-sub">Gratis en volledig vrijblijvend</p>
+          <div class="field-row">
+            <div class="field-group"><label>Voornaam</label><input type="text" id="f_fname" placeholder="Jan" /></div>
+            <div class="field-group"><label>Achternaam</label><input type="text" id="f_lname" placeholder="Janssen" /></div>
+          </div>
+          <div class="field-group"><label>E-mailadres</label><input type="email" id="f_email" placeholder="jan@mijnzaak.be" /></div>
+          <div class="field-group"><label>Telefoonnummer</label><input type="tel" id="f_phone" placeholder="+32 4xx xx xx xx" /></div>
+          <button class="btn-next" id="btnSubmit" onclick="submitForm()">✓ Ontvang mijn gratis offertes</button>
+          <p class="wizard-footer-note">Door te klikken ga je akkoord met onze <a href="#" style="color:var(--primary)">privacyverklaring</a>. Geen spam.</p>
+        </div>
+        <!-- Succes -->
+        <div class="wizard-body" id="wSuccess" style="display:none">
+          <div class="wizard-success">
+            <div class="success-icon">🎉</div>
+            <h3>Aanvraag ontvangen!</h3>
+            <p>Super! We koppelen jou binnen 24 uur aan de beste kassaleveranciers. Controleer je inbox voor een bevestiging.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
